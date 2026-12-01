@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[oc]
+build/
+dist/
+*.egg-info
+.venv
+.pytest_cache/
+
+# Secrets : ne JAMAIS commiter .env
+.env
+
+# Données lourdes / régénérables (le corpus traité data/processed/ EST versionné)
+data/raw/
+data/index/
+
+# Résultats d'essais locaux (garder eval/results.jsonl, metrics.json, report.md finaux)
+eval/tmp*/

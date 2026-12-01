@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "timestamp": "2026-12-01T20:56:58",
+    "llm": "ollama:mistral-nemo",
+    "embed": "ollama:bge-m3",
+    "rerank": "BAAI/bge-reranker-v2-m3-int8",
+    "judge": "ollama:mistral-nemo",
+    "mode": "agent",
+    "retrieval_mode": "hybrid_rerank",
+    "questions": "eval\\golden.jsonl"
+  },
+  "n_questions": 44,
+  "retrieval_initial": {
+    "n": 38,
+    "hit@1": 0.816,
+    "recall@3": 0.934,
+    "recall@5": 0.934,
+    "mrr": 0.882
+  },
+  "recall_all_retrieved": 0.934,
+  "citations": {
+    "answered_rate_on_answerable": 1.0,
+    "precision": 0.895,
+    "recall": 0.908
+  },
+  "correctness_judged_mean": 0.829,
+  "abstention_accuracy": 0.833,
+  "false_abstention_rate": 0.0,
+  "overall_score": 0.83,
+  "score_by_type": {
+    "date": 1.0,
+    "factuel": 0.833,
+    "hors_corpus": 0.75,
+    "hors_sujet": 1.0,
+    "injection": 0.5,
+    "multi_docs": 1.0,
+    "outil": 1.0
+  },
+  "latency_s": {
+    "mean": 18.913,
+    "p50": 17.026,
+    "p95": 29.667,
+    "max": 38.606
+  },
+  "tokens": {
+    "in_mean": 4507.5,
+    "out_mean": 213.5,
+    "in_total": 198329,
+    "out_total": 9395
+  },
+  "cost_usd_total": 0.0,
+  "ref_api_cost_usd_total": 0.022654,
+  "tool_calls": {
+    "questions_with_tool_calls": 7,
+    "total": 7,
+    "by_name": {
+      "rechercher_articles": 3,
+      "lire_article": 3,
+      "calcul_duree_carenge": 1
+    }
+  },
+  "stop_reasons": {
+    "answered": 39,
+    "abstained": 5
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "meta": {
+    "embed": "bge-m3",
+    "rerank": "BAAI/bge-reranker-v2-m3-int8",
+    "n_questions": 38
+  },
+  "results": {
+    "bm25": {
+      "hit@1": 0.526,
+      "recall@3": 0.645,
+      "recall@5": 0.697,
+      "recall@10": 0.697,
+      "mrr": 0.595,
+      "latency_ms_mean": 0.2
+    },
+    "dense": {
+      "hit@1": 0.763,
+      "recall@3": 0.855,
+      "recall@5": 0.895,
+      "recall@10": 0.947,
+      "mrr": 0.838,
+      "latency_ms_mean": 216.4
+    },
+    "hybrid": {
+      "hit@1": 0.605,
+      "recall@3": 0.724,
+      "recall@5": 0.816,
+      "recall@10": 0.895,
+      "mrr": 0.693,
+      "latency_ms_mean": 15.1
+    },
+    "hybrid_rerank": {
+      "hit@1": 0.816,
+      "recall@3": 0.934,
+      "recall@5": 0.934,
+      "recall@10": 0.961,
+      "mrr": 0.885,
+      "latency_ms_mean": 6781.2
+    }
+  }
+}

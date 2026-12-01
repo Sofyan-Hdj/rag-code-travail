@@ -1,0 +1,28 @@
+[project]
+name = "ragct"
+version = "1.0.0"
+description = "Assistant RAG + agent sur le Code du travail (LEGI, data.gouv.fr) — projet Generative AI I"
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "openai>=1.40",          # client OpenAI-compatible (Ollama local ou API)
+    "bm25s>=0.2.6",          # BM25 rapide
+    "PyStemmer>=2.2",        # stemming français pour BM25
+    "qdrant-client>=1.10",   # base vectorielle (mode local embarqué, filtres de métadonnées)
+    "numpy>=1.26",
+    "pydantic>=2.7",
+    "pydantic-settings>=2.3",
+    "python-dotenv>=1.0",
+    "tqdm>=4.66",
+]
+
+[project.optional-dependencies]
+rerank = ["fastembed>=0.4"]     # cross-encoder ONNX (pas de torch)
+ui = ["streamlit>=1.36"]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["uv_build>=0.8,<0.12.0"]
+build-backend = "uv_build"

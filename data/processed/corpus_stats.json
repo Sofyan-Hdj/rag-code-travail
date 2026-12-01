@@ -1,0 +1,44 @@
+{
+  "n_articles": 456,
+  "n_chunks": 468,
+  "n_articles_split": 10,
+  "article_words": {
+    "min": 8,
+    "median": 65.0,
+    "mean": 89.0,
+    "p90": 177,
+    "max": 855
+  },
+  "chunk_words": {
+    "median": 66.5,
+    "max": 295
+  },
+  "by_titre": {
+    "Titre Ier : Champ d'application": 1,
+    "Titre II : Formation et exécution du contrat de travail": 175,
+    "Titre III : Rupture du contrat de travail à durée indéterminée": 221,
+    "Titre IV : Contrat de travail à durée déterminée": 59
+  },
+  "in_force_since_by_year": {
+    "2008": 201,
+    "2009": 2,
+    "2011": 6,
+    "2012": 5,
+    "2013": 9,
+    "2014": 22,
+    "2015": 6,
+    "2016": 11,
+    "2017": 61,
+    "2018": 72,
+    "2019": 6,
+    "2020": 11,
+    "2021": 3,
+    "2022": 6,
+    "2023": 11,
+    "2024": 2,
+    "2025": 16,
+    "2026": 6
+  },
+  "with_nota": 102,
+  "with_cross_refs": 257
+}
